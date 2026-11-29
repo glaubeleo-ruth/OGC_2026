@@ -4,7 +4,7 @@ Gate for the first real submission (FINALE_PLAN Phase 2). Protocol: chimera
 `myalgorithm.algorithm` at timelimit=60, one subprocess per run, hard 80 s
 external timeout, sequential, verdict by `utils.check_feasibility` only.
 N=5 on the timing-sensitive overloaded trio, N=1 elsewhere; failures
-re-panelled after each fix. Run by Claude per the standing eva protocol.
+re-panelled after each fix. Run per the standing eva protocol.
 
 ## Two -1 classes found and fixed during the gauntlet
 

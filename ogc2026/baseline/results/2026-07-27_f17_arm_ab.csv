@@ -67,27 +67,27 @@ prob_31,"solver:baseline-arm (api.solve, assign_arm='baseline')",baseline,300.0,
 prob_31,"solver:congestion-arm (api.solve, assign_arm='congestion')",congestion,300.0,3,t300_spot,OK,True,,15301292.0,947.0,5919,9952.0,947,certified,234.459,35.541,248.4,True,,False,236.339,
 prob_38,"solver:baseline-arm (api.solve, assign_arm='baseline')",baseline,300.0,1,t300_spot,OK,True,,64105869.0,4765.0,3712,1889.0,,n/a,272.149,-2.149,217.4,True,,False,274.385,
 prob_38,"solver:congestion-arm (api.solve, assign_arm='congestion')",congestion,300.0,1,t300_spot,CRASH_INTERNAL,False,,-1,-1,-1,-1,,,,,,,,,0.027,"ModuleNotFoundError(""No module named 'utils'"") | Traceback (most recent call last):
-  File ""/private/tmp/claude-501/-Users-jungwoosuh-Desktop-workspace-03-Projects-OGC-2026/6332b06e-d056-4262-9589-90fb10c82042/scratchpad/f17ab/child_solve.py"", line 33, in <module>
+  File ""scratch/f17ab/child_solve.py"", line 33, in <module>
     import utils
 ModuleNotFoundError: No module named 'utils'
 "
 prob_38,"solver:baseline-arm (api.solve, assign_arm='baseline')",baseline,300.0,2,t300_spot,CRASH_INTERNAL,False,,-1,-1,-1,-1,,,,,,,,,0.023,"ModuleNotFoundError(""No module named 'utils'"") | Traceback (most recent call last):
-  File ""/private/tmp/claude-501/-Users-jungwoosuh-Desktop-workspace-03-Projects-OGC-2026/6332b06e-d056-4262-9589-90fb10c82042/scratchpad/f17ab/child_solve.py"", line 33, in <module>
+  File ""scratch/f17ab/child_solve.py"", line 33, in <module>
     import utils
 ModuleNotFoundError: No module named 'utils'
 "
 prob_38,"solver:congestion-arm (api.solve, assign_arm='congestion')",congestion,300.0,2,t300_spot,CRASH_INTERNAL,False,,-1,-1,-1,-1,,,,,,,,,0.024,"ModuleNotFoundError(""No module named 'utils'"") | Traceback (most recent call last):
-  File ""/private/tmp/claude-501/-Users-jungwoosuh-Desktop-workspace-03-Projects-OGC-2026/6332b06e-d056-4262-9589-90fb10c82042/scratchpad/f17ab/child_solve.py"", line 33, in <module>
+  File ""scratch/f17ab/child_solve.py"", line 33, in <module>
     import utils
 ModuleNotFoundError: No module named 'utils'
 "
 prob_38,"solver:baseline-arm (api.solve, assign_arm='baseline')",baseline,300.0,3,t300_spot,CRASH_INTERNAL,False,,-1,-1,-1,-1,,,,,,,,,0.023,"ModuleNotFoundError(""No module named 'utils'"") | Traceback (most recent call last):
-  File ""/private/tmp/claude-501/-Users-jungwoosuh-Desktop-workspace-03-Projects-OGC-2026/6332b06e-d056-4262-9589-90fb10c82042/scratchpad/f17ab/child_solve.py"", line 33, in <module>
+  File ""scratch/f17ab/child_solve.py"", line 33, in <module>
     import utils
 ModuleNotFoundError: No module named 'utils'
 "
 prob_38,"solver:congestion-arm (api.solve, assign_arm='congestion')",congestion,300.0,3,t300_spot,CRASH_INTERNAL,False,,-1,-1,-1,-1,,,,,,,,,0.023,"ModuleNotFoundError(""No module named 'utils'"") | Traceback (most recent call last):
-  File ""/private/tmp/claude-501/-Users-jungwoosuh-Desktop-workspace-03-Projects-OGC-2026/6332b06e-d056-4262-9589-90fb10c82042/scratchpad/f17ab/child_solve.py"", line 33, in <module>
+  File ""scratch/f17ab/child_solve.py"", line 33, in <module>
     import utils
 ModuleNotFoundError: No module named 'utils'
 "

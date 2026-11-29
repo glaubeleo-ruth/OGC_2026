@@ -16,7 +16,7 @@
 # already enforces its own 0.93*t - 1 watchdog against the timelimit IT is
 # given, so the split keeps the total wall under the raw limit with margin.
 #
-# Hard rules (CLAUDE.md) enforced here: fixed signature, never raises,
+# Hard submission rules enforced here: fixed signature, never raises,
 # never returns None, nothing unverified is preferred over a verified
 # incumbent, and the last resort is a feasible construction rather than an
 # empty dict whenever one can be built and audited inside the reserve.

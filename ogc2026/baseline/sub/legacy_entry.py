@@ -6,7 +6,7 @@
 #
 # This file is a thin wrapper. All heavy lifting lives in baseline_greedy.py
 # (seed construction) and alns/ (the ALNS controller). Hard rules from
-# CLAUDE.md are enforced here: the function never raises, never returns None,
+# the submission rules are enforced here: the function never raises, never returns None,
 # always keeps a feasible fallback (the seed), and always verifies with
 # utils.check_feasibility whatever it is about to return.
 #
@@ -395,7 +395,7 @@ def algorithm(prob_info, timelimit=60):
             # heavily congested (many blocks packed into overlapping-time
             # windows in one bay); ALNS's per-iteration check_feasibility
             # calls are not individually time-capped (utils.py is
-            # read-only, per CLAUDE.md), so a more congested starting state
+            # read-only, per the submission rules), so a more congested starting state
             # can make a single already-in-flight iteration arbitrarily
             # slow in a way no governor here catches until after the fact.
             # A fast, bounded, guaranteed-(-1) return beats a slow,

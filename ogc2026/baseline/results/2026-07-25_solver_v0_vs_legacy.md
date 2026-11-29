@@ -108,7 +108,7 @@ Both instances *are* solvable and *do* return a feasible solution — the
 `utils` audit passes once the pipeline is allowed to finish — but the wall
 clock overruns the requested `timelimit` itself (not just the 0.93×t−1
 governed budget), which is exactly the hard-rule-5 failure mode
-(`CLAUDE.md` §5: "Overrun = -1"). There is no `utils` stage failure here
+(submission rules §5: "Overrun = -1"). There is no `utils` stage failure here
 (stage/violations are N/A) — this is a **deadline-governor breach**, not a
 geometric/assignment infeasibility. On the real eval server (`timelimit=60`,
 `≤4` cores) this pattern would score **-1** on both instances if the overrun
@@ -210,7 +210,7 @@ point (`myalgorithm.algorithm`) was not modified and is not implicated by any
 finding here.
 
 **SOLVER-V0 STATUS: SUBMIT-UNSAFE (informational)** — if `solver/` were
-promoted to the entry point today, unmodified, it would fail the CLAUDE.md
+promoted to the entry point today, unmodified, it would fail the submission
 hard rules on multiple counts:
 
 - **-1 / infeasible-by-timeout**: 2/40 instances (prob_38, prob_40) — hard

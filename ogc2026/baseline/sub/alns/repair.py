@@ -610,7 +610,7 @@ def _milp_repack_impl(
     solver.parameters.max_time_in_seconds = max(0.1, float(time_cap))
     # This is one bounded-time solve within an otherwise single-threaded
     # algorithm; using the full eval-server core allowance (<=4, per
-    # CLAUDE.md) here buys better solution quality within max_time_in_seconds
+    # the submission rules) here buys better solution quality within max_time_in_seconds
     # rather than a longer runtime, since the wall-clock bound is fixed
     # regardless of worker count.
     solver.parameters.num_search_workers = 4

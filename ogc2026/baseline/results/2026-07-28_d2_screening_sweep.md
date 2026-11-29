@@ -333,7 +333,7 @@ stated as observations only:
   `screening_n1` / `remeasure_extra`):
   `ogc2026/baseline/results/2026-07-28_d2_screening_sweep.csv`
 - Progress journal (append-only, full run history + corrections):
-  `/private/tmp/claude-501/-Users-jungwoosuh-Desktop-workspace-03-Projects-OGC-2026/6332b06e-d056-4262-9589-90fb10c82042/scratchpad/d2_progress_journal.txt`
+  `scratch/d2_progress_journal.txt`
 - Per-call raw `info` JSON dumps (90 files):
-  `/private/tmp/claude-501/-Users-jungwoosuh-Desktop-workspace-03-Projects-OGC-2026/6332b06e-d056-4262-9589-90fb10c82042/scratchpad/d2_raw_info/`
-- Runner script: `/private/tmp/claude-501/-Users-jungwoosuh-Desktop-workspace-03-Projects-OGC-2026/6332b06e-d056-4262-9589-90fb10c82042/scratchpad/run_one_d2.py`
+  `scratch/d2_raw_info/`
+- Runner script: `scratch/run_one_d2.py`

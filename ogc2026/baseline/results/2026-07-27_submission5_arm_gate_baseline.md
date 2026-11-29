@@ -55,10 +55,10 @@ standing chimera protects it today.
 
 - Instances: prob_21, 26, 27, 31, 38, 40 (`train/prob_N.json`).
 - Timelimit: 60 s. Hard external timeout: 65 s (`subprocess.run(timeout=65)`
-  around each rep — enforced externally per CLAUDE.md, independent of
+  around each rep — enforced externally per the submission rules, independent of
   whatever internal watchdog `legacy_entry.py` itself runs).
 - Reps: N = 3 per instance (per this task's explicit spec; below the N ≥ 5
-  bar CLAUDE.md sets for ship/no-ship verdicts — this table supports P0(b)
+  bar the submission rules set for ship/no-ship verdicts — this table supports P0(b)
   and the ratio finalization below, not an independent ship/no-ship call on
   the legacy arm itself).
 - Server-parity mode, macOS limitations recorded honestly: `OMP_NUM_THREADS=1`,
@@ -79,7 +79,7 @@ standing chimera protects it today.
 - Each rep is a fresh top-level Python process invoking a one-shot runner
   that imports `legacy_entry`, calls `algorithm(prob, 60)`, then calls
   `utils.check_feasibility` on the result — feasibility is checked, not
-  assumed, exactly as CLAUDE.md requires.
+  assumed, exactly as the submission rules require.
 - Peak RSS via `resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss`
   (bytes on Darwin) — **measurement caveat**: 11 of the 18 reps were
   collected inside one persistent driver process before a mid-task restart
@@ -153,7 +153,7 @@ not return a result at all.
 **prob_38 rep 2 is a genuine −1: TIMEOUT at the 65 s hard external wall,
 1/3 reps (33%).** `legacy_entry.algorithm` did not return within
 timelimit(60) + 5 s and was killed by the external harness. Recorded as
-objective = −1, obj1/2/3 = −1, feasible = False, exactly per CLAUDE.md's
+objective = −1, obj1/2/3 = −1, feasible = False, exactly per the submission rules'
 "Timeout, crash, or None scores −1 — recorded as −1, never as a missing
 row."
 
@@ -161,7 +161,7 @@ row."
 prob_31 rep 3 (54.22 s), prob_38 rep 1 (54.01 s), prob_38 rep 2 (65.01 s,
 the −1 above), prob_38 rep 3 (54.09 s), prob_40 rep 1 (55.14 s). None of
 these overran the 65 s hard external timeout except rep 2, so 4 of the 5
-returned a feasible result — but all breach the margin CLAUDE.md's verdict
+returned a feasible result — but all breach the margin that the verdict
 rule treats as automatically SUBMIT-UNSAFE ("wall > 0.90×timelimit
 anywhere").
 
@@ -301,7 +301,7 @@ finding about the O11 architecture.
 
 ---
 *Measured by eva. Scripts (scratch, throwaway):*
-`/private/tmp/claude-501/-Users-jungwoosuh-Desktop-workspace-03-Projects-OGC-2026/6332b06e-d056-4262-9589-90fb10c82042/scratchpad/run_one_legacy.py`,
+`scratch/run_one_legacy.py`,
 `.../run_rep.py`, `.../driver.py` (first, partially-completed batched attempt —
 superseded by per-rep calls after a coordinator interruption; its 11 valid
 completed reps for prob_21/26/27/31(×2) were kept as-collected, matching the
